@@ -1,5 +1,7 @@
 # Automated Evocations (Variant Fork)
 
+# USE INSTEAD THIS MODULE: https://foundryvtt.com/packages/chefs-transformations or 
+
 ![Latest Release Download Count](https://img.shields.io/github/downloads/p4535992/foundryvtt-automated-evocations-variant/latest/module.zip?color=2b82fc&label=DOWNLOADS&style=for-the-badge)
 
 [![Forge Installs](https://img.shields.io/badge/dynamic/json?label=Forge%20Installs&query=package.installs&suffix=%25&url=https%3A%2F%2Fforge-vtt.com%2Fapi%2Fbazaar%2Fpackage%2Fautomated-evocations-variant&colorB=006400&style=for-the-badge)](https://forge-vtt.com/bazaar#package=automated-evocations-variant)
